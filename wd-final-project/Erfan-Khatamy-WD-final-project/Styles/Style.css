@@ -1,0 +1,346 @@
+/* قسمت فونت های اضافه شده و استفاده شده */
+
+@font-face {
+  font-family: "YekanBakh Regular";
+  src: url(../Fonts/YekanBakh-Regular.woff);
+}
+
+@font-face {
+  font-family: "YekanBakh Medium";
+  src: url(../Fonts/YekanBakh-Medium.woff);
+}
+
+@font-face {
+  font-family: "YekanBakh Heavy";
+  src: url(../Fonts/YekanBakh-Heavy.woff);
+}
+
+@font-face {
+  font-family: "YekanBakh Bold";
+  src: url(../Fonts/YekanBakh-Bold.woff);
+}
+
+/* تنظیمات کلی */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Tahoma", sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background-color: #fff;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* هدر */
+header {
+  background: linear-gradient(60deg, #e91e63, #0d47a1);
+  color: white;
+  padding: 15px 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 24px;
+  font-family: "YekanBakh Bold";
+  font-weight: 900;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo__logo {
+  width: 24px;
+
+  stroke: limegreen;
+  stroke-width: 2px;
+  fill: red;
+
+  filter: drop-shadow(0 0 18px limegreen)
+    drop-shadow(0 0 16px rgba(0, 255, 0, 0.6));
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+nav a {
+  display: inline-block;
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.3s ease, text-shadow 0.3s ease, transform 0.3 ease;
+}
+
+nav a:hover {
+  color: #66eaff;
+  text-shadow: 0 0 6px rgba(102, 234, 255, 0.8),
+    0 0 12px rgba(102, 234, 255, 0.6), 0 0 20px rgba(102, 234, 255, 0.4);
+
+  transform: translateY(-2px);
+}
+
+.contact {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  align-items: center;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  font-size: 12px;
+}
+
+body {
+  font-family: "YekanBakh Regular";
+  font-size: 20px;
+}
+
+/* بخش اصلی (Hero) */
+.hero {
+  background: url("../Images/gradient-abstract-wireframe-background_23-2149009903.avif")
+    no-repeat center center;
+  background-size: cover;
+  padding: 80px 0;
+  color: white;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  text-align: center;
+  gap: 40px;
+}
+
+.hero .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+}
+
+.hero-content h1 {
+  font-size: 36px;
+  margin-bottom: 20px;
+  line-height: 1.3;
+}
+
+.hero-content .btn {
+  display: inline-block;
+  background: transparent;
+  color: white;
+  border: 3px solid #ffcc00;
+  border-radius: 5px;
+  padding: 12px 24px;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 20px;
+  transition: all 0.3s ease;
+}
+
+.hero-content .btn:hover {
+  border: solid 2px #000000;
+  background: #ffd400;
+  color: #000000;
+  cursor: pointer;
+
+  box-shadow: 0 0 10px rgba(255, 212, 0, 0.8), 0 0 20px rgba(255, 212, 0, 0.6),
+    0 0 35px rgba(255, 212, 0, 0.4);
+
+  transform: translateY(-2px);
+}
+
+.hero-image img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.hero-image img:hover {
+  background: #ffd400;
+  color: #000000;
+  cursor: pointer;
+
+  box-shadow: 0 0 10px rgba(255, 212, 0, 0.8), 0 0 20px rgba(255, 212, 0, 0.6),
+    0 0 35px rgba(255, 212, 0, 0.4);
+
+  transform: translateY(-2px);
+}
+
+/* بخش خدمات */
+.services {
+  padding: 60px 0;
+  background: linear-gradient(90deg, #fdd835, #ffcc80);
+}
+
+.services .container {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.service-card {
+  background: #eeeeee;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  width: 300px;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-10px);
+  transform: scale(1.15);
+}
+
+.service-card .icon {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.service-card h3 {
+  margin-bottom: 15px;
+  color: #4a2d5a;
+}
+
+.service-card p {
+  font-size: 14px;
+  color: #666;
+}
+
+/* بخش توضیحات  */
+
+.explaination {
+  background: linear-gradient(90deg, #e8eaf6, #e3f2fd);
+}
+.explaination-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+}
+.explaination-content {
+  width: 600px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 24px;
+}
+.explaination-title {
+  font-size: 32px;
+}
+.explaination-text {
+  font-size: 18px;
+  line-height: 1.5;
+}
+.explaination-image {
+  width: 600px;
+}
+
+.ex-image {
+  width: 100%;
+  border-radius: 12px;
+}
+
+/* بخش گالری */
+
+.gallery {
+  background: linear-gradient(90deg, #d1c4e9, #bbdefb);
+}
+.gallery-hero {
+  text-align: center;
+}
+.gallery-hero-title {
+  font-weight: bolder;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 32px;
+  color: black;
+}
+
+.gallery__logo {
+  width: 32px;
+
+  stroke: white;
+  stroke-width: 2px;
+  fill: black;
+
+  filter: drop-shadow(0 0 18px black) drop-shadow(0 0 16px rgba(0, 0, 0, 0.6));
+}
+.gallery-main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.gallery-main-images {
+  width: 500px;
+}
+.gallery-main-image {
+  width: 100%;
+  height: 100%;
+}
+/* فوتر */
+footer {
+  background: linear-gradient(90deg, #607d8b, #5c6bc0);
+  color: white;
+  text-align: center;
+  padding: 5px 0;
+}
+
+.footer__container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ریسپانسیو */
+@media (max-width: 768px) {
+  header .container {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .hero .container {
+    flex-direction: column;
+  }
+
+  .services .container {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .service-card {
+    width: 100%;
+  }
+
+  .explaination-container {
+    flex-wrap: wrap;
+  }
+
+  .gallery-main-images {
+    width: 250px;
+  }
+}
